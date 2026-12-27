@@ -1,0 +1,26 @@
+{
+  "version": "1.1.0",
+  "description": "Orphestra Drop Windows system tray app and DAW bounce watcher CLI wrapper (zero npm dependencies).",
+  "homepage": "https://orphestra.io/integrations",
+  "license": "MIT",
+  "url": "https://orphestra.io/cli/windows/OrphestraDrop.ps1",
+  "hash": "1862a312627c5a721afd73519146a6552cb4ce63becb4ebee47a08ab3e5fef78",
+  "bin": [
+    [
+      "OrphestraDrop.ps1",
+      "orphestra-drop"
+    ]
+  ],
+  "suggest": {
+    "Node.js 18+ (required runtime)": [
+      "main/nodejs-lts",
+      "main/nodejs"
+    ]
+  },
+  "notes": [
+    "Requires Windows 10/11 and Node.js 18+ available on PATH (e.g., 'scoop install main/nodejs-lts').",
+    "On first launch, OrphestraDrop.ps1 automatically downloads orphestra-drop.mjs to %USERPROFILE%\\.orphestra\\orphestra-drop.mjs if missing.",
+    "Optional manual/offline setup: place https://orphestra.io/cli/orphestra-drop.mjs at %USERPROFILE%\\.orphestra\\orphestra-drop.mjs before launching.",
+    "Settings are stored in %USERPROFILE%\\.orphestra\\windows-settings.json."
+  ]
+}
